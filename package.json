@@ -1,0 +1,14 @@
+{
+  "name": "apptrazapp",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev -w packages/backend",
+    "dev:mobile": "npm run dev -w packages/mobile",
+    "build:shared": "npm run build -w packages/shared",
+    "lint": "npm run lint -w packages/backend -w packages/shared",
+    "typecheck": "npm run typecheck -w packages/backend -w packages/shared"
+  }
+}
